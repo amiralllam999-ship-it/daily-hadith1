@@ -1,0 +1,143 @@
+/* تنسيق عام */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fef9e7; /* لون أبيض مائل للذهبي الفاتح */
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* العنوان الرئيسي */
+.header {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.header h1 {
+    color: #b8860b; /* لون ذهبي */
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* زر عرض الحديث */
+.show-hadith-btn {
+    background-color: #8b6914; /* لون ذهبي غامق */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin: 20px 0;
+}
+
+.show-hadith-btn:hover {
+    background-color: #a87c1a;
+}
+
+/* صندوق الحديث */
+.hadith-container {
+    display: none;
+    background-color: white;
+    width: 90%;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.hadith-text {
+    font-size: 1.5rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.hadith-source {
+    color: #8b6914;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+/* صندوق التفسير */
+.explanation-container {
+    display: none;
+    background-color: #fef5e7; /* لون ذهبي فاتح */
+    width: 90%;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    text-align: right;
+}
+
+.explanation-title {
+    color: #8b6914;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.explanation-text {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #333;
+}
+
+/* أزرار التحكم */
+.controls {
+    display: none;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.control-btn {
+    background-color: #8b6914; /* لون ذهبي غامق */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.control-btn:hover {
+    background-color: #a87c1a;
+}
+
+/* التجاوب مع الشاشات الصغيرة */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 2rem;
+    }
+    
+    .hadith-text {
+        font-size: 1.3rem;
+    }
+    
+    .controls {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .control-btn {
+        width: 100%;
+        max-width: 250px;
+    }
+}
